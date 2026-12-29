@@ -6,16 +6,18 @@ brew install --cask kernel-hunter/boost/boost
 
 ## Boost
 
-A memory and disk utility for macOS that tells you the truth —
-[source](https://github.com/Kernel-Hunter/boost).
+A free, open source Mac app for memory and disk space.
+[Website](https://kernel-hunter.github.io/boost/), [source](https://github.com/Kernel-Hunter/boost).
 
 Boost is signed with a local certificate rather than notarized, because
-notarization needs a paid Apple Developer account. If macOS refuses to open it,
-either clear the quarantine flag:
+notarization needs a paid Apple Developer account. This cask clears the
+quarantine flag for you, so the app opens normally. If macOS still refuses to
+open it, clear the flag yourself:
 
 ```bash
 xattr -dr com.apple.quarantine /Applications/Boost.app
 ```
 
-or install with `brew install --cask --no-quarantine kernel-hunter/boost/boost`,
-or build it from source, which avoids the question entirely.
+You can also build it from source, which avoids the question entirely.
+
+After the first install, Boost updates itself.
