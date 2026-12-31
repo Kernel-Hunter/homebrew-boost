@@ -1,6 +1,6 @@
 cask "boost" do
-  version "1.8.5"
-  sha256 "817829df9a33d365c319ebaef733a4246fa9a1dc97c42c266613a38fc86bc422"
+  version "1.8.6"
+  sha256 "bd4ac3fc00191ff2523b3959cb376548940f02d97db01adb785e0661f090964d"
 
   url "https://github.com/Kernel-Hunter/boost/releases/download/v#{version}/Boost.zip"
   name "Boost"
